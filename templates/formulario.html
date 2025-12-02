@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block titulo_pagina %}Formulario{% endblock %}
+
+{% block contenido %}
+
+    <h1>Formulario</h1>
+
+    <form action="/inspector" method="POST">
+
+        <div>
+            <label for="q">q</label>
+            <input type="text" name="q" id="q">
+        </div>
+        <div>
+            <label for="debug">Debug</label>
+            <input type="checkbox" name="debug" id="debug">
+        </div>
+        <div>
+            <label for="categoria">Categoria</label>
+            <select name="categoria">
+                <option value="valor1">Opción 1</option>
+                <option value="valor2">Opción 2</option>
+                <option value="valor3">Opción 3</option>
+            </select>
+        </div>
+        <div>
+            <label for="archivo">Ingrese una imagen</label>
+            <input type="file" name="archivo" id="archivo">
+        </div>
+        <div>
+            <button type="submit">Enviar</button>
+        </div>
+
+    </form>
+
+
+{% endblock %}

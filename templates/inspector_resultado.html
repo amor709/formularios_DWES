@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block titulo_pagina %}Inspector resultado{% endblock %}
+
+{% block contenido %}
+
+<h1>Resultado</h1>
+        <ul>
+            {% for clave, valor in info.items() %}
+            <li>{{ clave }}: {{ valor }}</li>
+            {% endfor %}
+        </ul>
+
+
+{% endblock %}

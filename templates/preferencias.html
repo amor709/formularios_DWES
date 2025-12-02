@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block titulo_pagina %}Preferencias{% endblock %}
+
+{% block contenido %}
+
+<h1>Preferencias</h1>
+
+<form action="/preferencias" method="POST">
+    <div>
+        <p>Elija el tema que quiera usar</p>
+        <label>
+            <input type="radio" name="tema" value="claro" checked> Claro
+        </label>
+        <label>
+            <input type="radio" name="tema" value="oscuro"> Oscuro
+        </label>
+    </div>
+    <div>
+        <p>Elija el tamaño de fuente</p>
+        <label>
+            <input type="radio" name="fuente" value="pequeño" checked> Pequeño
+        </label>
+        <label>
+            <input type="radio" name="fuente" value="mediano"> Mediano
+        </label>
+        <label>
+            <input type="radio" name="fuente" value="grande"> Grande
+        </label>
+    </div>
+    <div>
+        <p>Elija el idioma</p>
+        <label>
+            <input type="radio" name="idioma" value="ingles" checked> Inglés
+        </label>
+        <label>
+            <input type="radio" name="idioma" value="espanol"> Español
+        </label>
+    </div>
+    <div>
+        <input type="submit" value="Guardar">
+    </div>
+</form>
+
+{% endblock %}
